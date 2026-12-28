@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 1100" role="img" aria-labelledby="title desc">
+<title id="title">Eucalyptus leaves on a warm yellow background</title>
+<desc id="desc">A botanical illustration of rounded sage and deep green eucalyptus leaves against golden yellow.</desc>
+<defs>
+ <linearGradient id="bg" x2="1" y2="1"><stop stop-color="#f5c54e"/><stop offset="1" stop-color="#e6a91e"/></linearGradient>
+ <linearGradient id="leaf" x2="1" y2="1"><stop stop-color="#9eb58b"/><stop offset="1" stop-color="#526d47"/></linearGradient>
+ <linearGradient id="leaf2" x2="1" y2="1"><stop stop-color="#718d61"/><stop offset="1" stop-color="#354f38"/></linearGradient>
+</defs>
+<rect width="900" height="1100" fill="url(#bg)"/>
+<path d="M455 1100 C440 850 480 620 445 390 C425 250 450 120 505 -20" fill="none" stroke="#354d35" stroke-width="13" stroke-linecap="round"/>
+<path d="M455 830 C330 690 230 550 105 385 M456 700 C585 560 680 410 790 240 M450 500 C315 390 240 260 190 115 M465 360 C570 270 635 150 665 30" fill="none" stroke="#405d3d" stroke-width="9" stroke-linecap="round"/>
+<g fill="url(#leaf)" stroke="#456344" stroke-width="4">
+ <ellipse cx="240" cy="565" rx="83" ry="145" transform="rotate(-42 240 565)"/>
+ <ellipse cx="150" cy="405" rx="75" ry="132" transform="rotate(-48 150 405)"/>
+ <ellipse cx="340" cy="730" rx="88" ry="150" transform="rotate(-48 340 730)"/>
+ <ellipse cx="645" cy="540" rx="88" ry="150" transform="rotate(42 645 540)"/>
+ <ellipse cx="750" cy="340" rx="78" ry="140" transform="rotate(38 750 340)"/>
+ <ellipse cx="560" cy="710" rx="86" ry="145" transform="rotate(42 560 710)"/>
+ <ellipse cx="270" cy="220" rx="75" ry="130" transform="rotate(-38 270 220)"/>
+ <ellipse cx="620" cy="170" rx="78" ry="132" transform="rotate(36 620 170)"/>
+</g>
+<g fill="url(#leaf2)" stroke="#304a35" stroke-width="4">
+ <ellipse cx="410" cy="400" rx="78" ry="140" transform="rotate(-5 410 400)"/>
+ <ellipse cx="495" cy="555" rx="76" ry="138" transform="rotate(12 495 555)"/>
+ <ellipse cx="390" cy="900" rx="76" ry="138" transform="rotate(-20 390 900)"/>
+ <ellipse cx="535" cy="270" rx="70" ry="126" transform="rotate(25 535 270)"/>
+</g>
+<g fill="none" stroke="#d5dfc3" stroke-width="3" opacity=".65">
+ <path d="M240 565 Q350 680 455 830 M150 405 Q290 520 455 700 M340 730 Q400 760 455 830 M645 540 Q545 620 456 700 M750 340 Q600 500 456 700 M560 710 Q500 770 455 830 M270 220 Q350 330 450 500 M620 170 Q560 260 465 360"/>
+</g>
+</svg>
